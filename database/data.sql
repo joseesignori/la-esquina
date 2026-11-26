@@ -1,10 +1,3 @@
--- =====================================================================
--- La Esquina - Datos iniciales - MySQL 8
--- Idempotente: se puede ejecutar varias veces sin duplicar datos.
--- Claves de acceso: propietario / Propietario2026
---                   vendedor1, vendedor2 / Vendedor2026
--- (las claves se guardan con hash BCrypt, nunca en texto plano)
--- =====================================================================
 
 INSERT INTO categoria (nombre) VALUES
     ('Abarrotes'), ('Bebidas'), ('Conservas'),
