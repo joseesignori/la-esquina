@@ -1,10 +1,4 @@
--- =====================================================================
--- La Esquina - Modelo físico (MySQL 8.0.16 o superior, motor InnoDB)
--- Se ejecuta automáticamente al iniciar la aplicación y es idempotente
--- (CREATE TABLE IF NOT EXISTS), por lo que también puede correrse a mano
--- desde MySQL Workbench (File > Open SQL Script > Ejecutar).
--- Las fechas se guardan en hora UTC (DATETIME) y se muestran en hora de Lima.
--- =====================================================================
+
 
 CREATE TABLE IF NOT EXISTS categoria (
     id_categoria INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
