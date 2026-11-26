@@ -1,0 +1,27 @@
+@if (auth.sesion(); as s) {
+  <nav class="menu">
+    <div class="menu-interno">
+      <a class="marca" routerLink="/ventas/nueva">La <span>Esquina</span></a>
+      <a class="enlace" routerLink="/ventas/nueva" routerLinkActive="activo">Nueva venta</a>
+      <a class="enlace" routerLink="/productos" routerLinkActive="activo">Productos</a>
+      <a class="enlace" routerLink="/alertas" routerLinkActive="activo">Alertas
+        @if (auth.totalAlertas() > 0) {
+          <span class="insignia">{{ auth.totalAlertas() }}</span>
+        }
+      </a>
+      <a class="enlace" routerLink="/reportes/diario" routerLinkActive="activo">Reporte diario</a>
+      @if (auth.esPropietario()) {
+        <a class="enlace" routerLink="/entradas" routerLinkActive="activo">Entradas</a>
+        <a class="enlace" routerLink="/ajustes" routerLinkActive="activo">Ajustes</a>
+        <a class="enlace" routerLink="/movimientos" routerLinkActive="activo">Movimientos</a>
+        <a class="enlace" routerLink="/categorias" routerLinkActive="activo">Categorías</a>
+        <a class="enlace" routerLink="/proveedores" routerLinkActive="activo">Proveedores</a>
+      }
+      <div class="sesion">
+        <span>{{ s.nombreCompleto }} ({{ s.etiquetaRol }})</span>
+        <button type="button" class="boton secundario chico" (click)="salir()">Salir</button>
+      </div>
+    </div>
+  </nav>
+}
+<router-outlet />

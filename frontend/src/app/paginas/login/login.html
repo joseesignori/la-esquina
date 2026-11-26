@@ -1,0 +1,18 @@
+<main class="login-caja">
+  <div class="tarjeta">
+    <h1>La <span>Esquina</span></h1>
+    <p class="subtitulo" style="text-align:center">Ventas e inventario de la tienda</p>
+
+    <app-avisos [error]="error()" />
+
+    <form (ngSubmit)="ingresar()">
+      <label for="usuario">Usuario</label>
+      <input type="text" id="usuario" name="usuario" [(ngModel)]="usuario" autofocus required>
+      <label for="clave">Clave</label>
+      <input type="password" id="clave" name="clave" [(ngModel)]="clave" required>
+      <div class="fila-botones">
+        <button type="submit" class="boton ancho" [disabled]="cargando()">Ingresar</button>
+      </div>
+    </form>
+  </div>
+</main>
